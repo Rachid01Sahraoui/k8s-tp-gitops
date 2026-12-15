@@ -1,4 +1,4 @@
-﻿import os
+import os
 import psycopg
 from flask import Flask, jsonify
 
@@ -16,7 +16,7 @@ def db():
 
 @app.get("/api/health")
 def health():
-    return "ok"
+    return "ok - GitOps TP8 v2"
 
 
 @app.get("/api/visites")
