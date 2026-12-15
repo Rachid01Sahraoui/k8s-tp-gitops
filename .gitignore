@@ -1,0 +1,11 @@
+﻿.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kubeconfig
+kubeconfig
+secret*.yaml
+secret*.yml
+*-secret.yaml
+*-secret.yml

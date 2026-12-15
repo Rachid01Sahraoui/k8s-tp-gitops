@@ -1,0 +1,41 @@
+api:
+  replicas: 1
+  image:
+    repository: ensah/api
+    tag: "1.0"
+    pullPolicy: IfNotPresent
+  containerPort: 8000
+  servicePort: 8000
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 500m
+      memory: 256Mi
+  dbHost: postgres
+  secretName: db-cred
+
+frontend:
+  replicas: 1
+  image:
+    repository: nginxinc/nginx-unprivileged
+    tag: "1.27-alpine"
+    pullPolicy: IfNotPresent
+  containerPort: 8080
+  servicePort: 80
+
+postgres:
+  image:
+    repository: postgres
+    tag: "17"
+    pullPolicy: IfNotPresent
+  servicePort: 5432
+  storage: 1Gi
+  storageClassName: standard
+  secretName: db-cred
+
+gateway:
+  name: eg
+  namespace: envoy-gateway-system
+  sectionName: http
