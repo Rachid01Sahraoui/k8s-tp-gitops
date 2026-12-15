@@ -9,14 +9,11 @@ api:
       memory: 256Mi
   image:
     repository: ghcr.io/rachid01sahraoui/ensah-api
-    tag: "bootstrap"
+    tag: "1e20a5d0d8a28f5baa509dd8522360580e477613"
     pullPolicy: IfNotPresent
-
 frontend:
   replicas: 1
-
 postgres:
   storage: 1Gi
-
 gateway:
   hostname: dev.tp7.local
