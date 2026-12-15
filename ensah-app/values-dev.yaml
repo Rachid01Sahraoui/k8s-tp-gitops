@@ -9,7 +9,7 @@ api:
       memory: 256Mi
   image:
     repository: ghcr.io/rachid01sahraoui/ensah-api
-    tag: "1e20a5d0d8a28f5baa509dd8522360580e477613"
+    tag: "5d9cb1be128174a3d2445edc54ca891e5868e46c"
     pullPolicy: IfNotPresent
 frontend:
   replicas: 1
